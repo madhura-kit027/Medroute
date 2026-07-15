@@ -1,0 +1,6 @@
+{
+  "name": "MedRoute AI",
+  "description": "Smart Multi-Specialty AI Triage & Doctor-Patient Consultation Portal",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
